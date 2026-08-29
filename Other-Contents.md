@@ -19,6 +19,4 @@ A beneficial effect that will give a 5% bonus per level to your global spell pow
 ## *.☽ Magic Imbuement
 A beneficial effect that will give a 25% bonus per level to your mana regeneration. Currently, it can only be acquired by mineral drakes when they eat the arcane mixture (perhaps in the future we'll make regular foods with this effect).
 ## *.☽ Envenomated (voidkin)
-A harmful effect that decreases your eldritch magic resistance by 15% per level, and is inflicted alongside blindness when bit by a voidkin. It can be told apart from the forest dragonborn envenomated effect by its eye icon and the fact that it displays a sculk overlay that slightly darkens the screen.
-## *.☽ Envenomated (forest dragonborn)
-_No information currently available_
+A harmful effect that decreases your eldritch magic resistance by 15% per level, and is inflicted alongside blindness when bit by a voidkin.
