@@ -6,7 +6,7 @@ Blocks within this tag will only be breakable specifically by tools of silver ti
 ### Base Blocks
 - N/A
 
-✧˚·➤ warm_blocks
+# ✧˚·➤ warm_blocks
 Blocks within this tag will be regarded as warm blocks that fire dragonborns can stay around to survive freezing temperatures.
 
 ### Base Blocks
