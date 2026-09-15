@@ -24,20 +24,9 @@ _Dragonslayers are void elves who trained to specialise their combat techniques 
 - **Dragon Hunter:** Non-ranged attacks deal 15% more damage to dragon-like creatures; this includes the ender dragon as well as players who have a dragonborn or mineral drake origin.
 - **Efficient Runner:** Sprinting will let you step up full blocks with no need to jump.
 
-### Neutral traits
-N/A
-
-### Negative traits
-N/A
 ## ✧˚·➤ Variant: Endermancer
 (Impact: low)\
 _Endermancer void elves have a fearsome reputation, and some may say that a good reason hides behind it; these void elves spent their lives studying and practicing the art of exploiting the energies that's naturally part of them, rendering their ender magic deadlier._
 
 ### Positive traits
 - **Ender Affinity:** Your ender spell power is increased by 20% and your teleport spell is always overlevelled by 1, letting you teleport slightly further than other variants.
-
-### Neutral traits
-N/A
-
-### Negative traits
-N/A
