@@ -1,5 +1,5 @@
 # ✧˚·➤ Void Elf
-(Impact: medium)\
+### Impact: medium
 _As a near perfect combination of both human and enderman, void elves carry similar traits as many of the creatures that dwell in the End... but also some of their drawbacks. Void elves are said to have been born eons ago, when mankind first discovered the End and shared a blooming civilisation with the once powerful Ancient Builders; but one day, a war known as the Great Destruction struck them all, reducing this harmony to ashes and changing what was left forever._
 
 ### **Positive traits**
