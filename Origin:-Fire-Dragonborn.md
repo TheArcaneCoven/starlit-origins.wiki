@@ -1,5 +1,5 @@
 # ✧˚·➤ Fire Dragonborn
-🟠 Impact: medium
+🟠 Impact: medium\
 _Despite appearances, fire dragonborns are not true relatives of most draconic species that thrive in the Overworld; they are thought to be modern descendants of dragons that once originated from the Nether. Most fire dragonborns nowadays tend to live in regions of the world where the climate is warmer. High temperatures rhymes with comfort to them, and can even give them unexpected advantages._
 
 ### Positive traits
@@ -15,7 +15,7 @@ _Despite appearances, fire dragonborns are not true relatives of most draconic s
 - **Cold-sensitive:** You take 50% more damage from ice magic.
 
 ## *.☽ Variant: Salamander
-🔴 Impact: high
+🔴 Impact: high\
 _Salamander fire dragonborns are strangely adapted to spending the most of their time in lava. Their uniqueness is pointed out by their ability to swim effortlessly in magma, as well as finding benefits from doing so._
 ### Positive traits
 - **Thermotherapy:** All healing received is increased by 25% while in contact with lava. _planned: If not, the residual lava on your body dries into mineral plates that provide additional protection, increasing your armor and armor toughness by 4 instead._
