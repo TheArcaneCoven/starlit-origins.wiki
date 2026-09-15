@@ -18,7 +18,7 @@ _As a near perfect combination of both human and enderman, void elves carry simi
 ### **Negative traits**
 - **Water Weakness:** Water and rain cause you immense discomfort, decreasing all damage dealt and mining speed by 75%. You swim 50% slower than the average player.
 - **Potion Aversion:** Your body does not process water-based products too well, causing positive potion effects to last 25% less time.
-## ✧˚·➤ Variant: Dragonslayer
+## *.☽ Variant: Dragonslayer
 (Impact: low)\
 _Dragonslayers are void elves who trained to specialise their combat techniques against dragons and dragon-like creatures. This strangely specific elite is said to have been created to ensure the void elves' survival throughout the Great Destruction, a war waged by the Ender dragons looking to conquer the dimension a long time ago; it now mostly lives on as a part of void elves' traditions and culture._
 
@@ -26,7 +26,7 @@ _Dragonslayers are void elves who trained to specialise their combat techniques 
 - **Dragon Hunter:** Non-ranged attacks deal 15% more damage to dragon-like creatures; this includes the ender dragon as well as players who have a dragonborn or mineral drake origin.
 - **Efficient Runner:** Sprinting will let you step up full blocks with no need to jump.
 
-## ✧˚·➤ Variant: Endermancer
+## *.☽ Variant: Endermancer
 (Impact: low)\
 _Endermancer void elves have a fearsome reputation, and some may say that a good reason hides behind it; these void elves spent their lives studying and practicing the art of exploiting the energies that's naturally part of them, rendering their ender magic deadlier._
 
@@ -48,7 +48,7 @@ _Despite appearances, fire dragonborns are not true relatives of most draconic s
 ### Negative traits
 - **Hypothermia:** Frozen biomes are deadly environments. Entering a frozen biome will make you suffer from a _slowed II_ effect and start a 1:30 minute timer, at the end of which you will enter a state of severe hypothermia, taking freezing damage over time. You may only prevent this damage by staying within 4 blocks of a warm block (glowstone, fire, lava, magma, campfire, brazier).
 - **Cold-sensitive:** You take 50% more damage from ice magic.
-## ✧˚·➤ Variant: Salamander
+## *.☽ Variant: Salamander
 (Impact: high)\
 _Salamander fire dragonborns are strangely adapted to spending the most of their time in lava. Their uniqueness is pointed out by their ability to swim effortlessly in magma, as well as finding benefits from doing so._
 ### Positive traits
