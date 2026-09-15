@@ -12,4 +12,4 @@ If you'd like to see one added, feel free to contact us or to open an issue abou
 ➤ You can suggest a change by opening an issue, or by joining our Discord server and making a post in the suggestion forum there.
 
 ## *.☽ "Some of the origins feel like the base mod. Is it normal?"
-➤ Yes! Some of the origins in this addon are fully intended to sound similar to the base Origins mod's. Nostalgia had us take inspiration from our favourite base origins and come up with something that feels close to them, while still being our own creation that connects seamlessly with Iron's Spells. We hope you enjoy our personal take :3
+➤ Yes! Some of the origins in this addon are fully intended to sound similar to the base Origins mod's. Nostalgia had us take inspiration from our favourite base origins and come up with something that feels close to them, while still being our own creation that holds its own vibe, lore and seamless connection with Iron's Spells. We hope you enjoy our personal take :3
