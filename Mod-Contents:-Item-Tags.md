@@ -40,7 +40,7 @@ Any item within this tag will become edible for origins whose diet is restricted
 - Raw Emerald Gingerbread
 
 # ✧˚·➤ charred_foods
-Any item within this tag will become edible for salamander dragonborns, and inedible for the rest.
+Any item within this tag will become edible for salamander dragonborns, and inedible for anyone else.
 
 ### Base Items
 - Charred Fish
