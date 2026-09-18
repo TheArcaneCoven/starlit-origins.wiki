@@ -18,10 +18,10 @@ _Despite appearances, fire dragonborns are not true relatives of most draconic s
 🔴 Impact: high\
 _Salamander fire dragonborns are strangely adapted to spending the most of their time in lava. Their uniqueness is pointed out by their ability to swim effortlessly in magma, as well as finding benefits from doing so._
 ### Positive traits
-- **Thermotherapy:** All healing received is increased by 25% while in contact with lava. _planned: If not, the residual lava on your body dries into mineral plates that provide additional protection, increasing your armor and armor toughness by 4 instead._
+- **Thermotherapy:** All healing received is increased by 25% while in contact with lava. If not, the residual lava on your body dries into mineral plates that provide additional protection, increasing your armor and armor toughness by 3 instead.
 - **Magma Dweller:** You can swim in lava at a decent speed by sprinting and have the ability to see clearly below its surface.
 - **Magmatic Leap:** While submerged, hit your primary power keybind to dash forward with great force, allowing brief accelerations or the ability to launch yourself out of the magmatic depths. (drains saturation/hunger, 10 second cooldown)
 
 ### Negative traits
-- **Adapted Swimmer:** You are slow and clumsy outside of your preferred environment, decreasing your land movement speed by 40%.
+- **Adapted Swimmer:** You are slow and clumsy outside of your preferred environment, decreasing your land movement speed by 50%.
 - **Ash Devourer:** You know no such thing as raw or medium rare food and cannot digest anything that isn't overcooked. Your diet is restricted to charred foods, mostly obtained by cooking regular foods a second time.
