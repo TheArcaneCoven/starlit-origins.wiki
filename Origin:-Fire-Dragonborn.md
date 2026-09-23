@@ -25,3 +25,18 @@ _Salamander fire dragonborns are strangely adapted to spending the most of their
 ### Negative traits
 - **Adapted Swimmer:** You are slow and clumsy outside of your preferred environment, decreasing your land movement speed by 50%.
 - **Ash Devourer:** You know no such thing as raw or medium rare food and cannot digest anything that isn't overcooked. Your diet is restricted to charred foods, mostly obtained by cooking regular foods a second time.
+## *.☽ Variant: Desert Soarer
+🔴 Impact: high\
+_Desert Soarer fire dragonborns are the only variant whose wings are powerful enough to allow reaching the skies; however, they exhaust quickly unless carried by hot air currents. Desert Soarers are thus often seen thriving in warm biomes, where they are known for their greed, their strange obsession for hoarding gold and their strong tendency for agression and turf wars._
+### Positive traits
+- **Winged:** You perpetually have elytra without the need to ever wear any.
+- **Flap!:** You can flap your wings, boosting yourself while flying at the cost of some hunger points. (cooldown: 6s) (hunger cost: 2pts)
+- **Glider:** You can take advantage of warm air currents to keep yourself in the air. When in a warm biome, press your sneak keybind mid-flight to activate gliding mode, locking your current y level and allowing you to glide indefinitely.
+- **Fire Breath:** Hold your secondary key to unleash a long range fire breath ability. Upon being aimed at a block, the attack leaves fire fields in its wake for 5 seconds, damaging anything caught by the flames. (range: 16 blocks) (damage: 5 - 6 per second)
+- **Hoarding Instincts:** When standing within 8 blocks of at least 5 gold blocks, gain +3 armor and armor toughness. Concerned about your treasures, you show increased aggression towards beings known for their liking for gold; you deal 20% more damage at all times to dwarves, piglins and other desert soarers.
+
+### Negative traits
+- **Gold Hoarder:** You are marked as a creature that particularly likes gold.
+- **Cold Shock:** You cannot achieve flight while under the effect of hypothermia, or while affected by the _chilled_ effect. Taking cryomancy damage has 50% chance to disturb your flight, making you plummet to the ground.
+- **Brittle Bones:** You take more damage from falling and flying into blocks.
+- **Carnivore:** Your diet is restricted to meat-based products.
