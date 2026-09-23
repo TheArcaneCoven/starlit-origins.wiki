@@ -27,7 +27,7 @@ _Salamander fire dragonborns are strangely adapted to spending the most of their
 - **Ash Devourer:** You know no such thing as raw or medium rare food and cannot digest anything that isn't overcooked. Your diet is restricted to charred foods, mostly obtained by cooking regular foods a second time.
 ## *.☽ Variant: Desert Soarer
 🔴 Impact: high\
-_Desert Soarer fire dragonborns are the only variant whose wings are powerful enough to allow reaching the skies; however, they exhaust quickly unless carried by hot air currents. Desert Soarers are thus often seen thriving in warm biomes, where they are known for their greed, their strange obsession for hoarding gold and their strong tendency for agression and turf wars._
+_Desert Soarer fire dragonborns are the only variant whose wings are powerful enough to allow reaching the skies; however, they exhaust quickly unless carried by hot air currents. Desert Soarers are thus often seen thriving in warm biomes, where they are known for their greed, their strange obsession for hoarding gold and their strong tendency for aggression and turf wars._
 ### Positive traits
 - **Winged:** You perpetually have elytra without the need to ever wear any.
 - **Flap!:** You can flap your wings, boosting yourself while flying at the cost of some hunger points. (cooldown: 6s) (hunger cost: 2pts)
