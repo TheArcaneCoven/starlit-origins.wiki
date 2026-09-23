@@ -19,7 +19,7 @@ _As a near perfect combination of both human and enderman, void elves carry simi
 _Dragonslayers are void elves who trained to specialise their combat techniques against dragons and dragon-like creatures. This strangely specific elite is said to have been created to ensure the void elves' survival throughout the Great Destruction, a war waged by the Ender dragons looking to conquer the dimension a long time ago; it now mostly lives on as a part of void elves' traditions and culture._
 
 ### Positive traits
-- **Dragon Hunter:** Non-ranged attacks deal 15% more damage to dragon-like creatures; this includes the ender dragon as well as players who have a dragonborn or mineral drake origin.
+- **Dragon Hunter:** Non-ranged attacks deal 20% more damage to dragon-like creatures; this includes the ender dragon as well as players who have a dragonborn or mineral drake origin.
 - **Efficient Runner:** Sprinting will let you step up full blocks with no need to jump.
 
 ## *.☽ Variant: Endermancer
