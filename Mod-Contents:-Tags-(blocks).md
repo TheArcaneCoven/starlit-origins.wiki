@@ -19,3 +19,10 @@ Blocks within this tag will be regarded as warm blocks that fire dragonborns can
 - Soul Brazier (Iron's Spells)
 - Soul Campire
 - Soul Fire
+
+# ✧˚·➤ golden_blocks
+Blocks in this tag will be regarded as valid treasure blocks by the Desert Soarers' Hoarding Instincts power.
+
+### Base Blocks
+- Gold Block
+- Raw Gold Block
