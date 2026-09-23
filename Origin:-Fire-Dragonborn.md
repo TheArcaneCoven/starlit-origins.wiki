@@ -11,7 +11,7 @@ _Despite appearances, fire dragonborns are not true relatives of most draconic s
 - **Ember Particles**
 
 ### Negative traits
-- **Hypothermia:** Frozen biomes are deadly environments. Entering a frozen biome will make you suffer from a _slowed II_ effect and start a 1:30 minute timer, at the end of which you will enter a state of severe hypothermia, taking freezing damage over time. You may only prevent this damage by staying within 4 blocks of a warm block (glowstone, fire, lava, magma, campfire, brazier).
+- **Hypothermia:** Frozen biomes are deadly environments. Entering a frozen biome will make you suffer from a _slowed II_ effect and start a 1:30 minute timer, at the end of which you will enter a state of severe hypothermia, taking freezing damage over time. You may only prevent this damage by staying within 4 blocks of a [warm block](https://github.com/TheArcaneCoven/starlit-origins/wiki/Mod-Contents:-Tags-(blocks)#-warm_blocks).
 - **Cold-sensitive:** You take 50% more damage from ice magic.
 
 ## *.☽ Variant: Salamander
