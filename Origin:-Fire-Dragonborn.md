@@ -32,7 +32,7 @@ _Desert Soarer fire dragonborns are the only variant whose wings are powerful en
 - **Winged:** You perpetually have elytra without the need to ever wear any.
 - **Flap!:** You can flap your wings, boosting yourself while flying at the cost of some hunger points. (cooldown: 6s) (hunger cost: 2pts)
 - **Glider:** You can take advantage of warm air currents to keep yourself in the air. When in a warm biome, press your sneak keybind mid-flight to activate gliding mode, locking your current y level and allowing you to glide indefinitely.
-- **Fire Breath:** Hold your secondary key to unleash a long range fire breath ability. Upon being aimed at a block, the attack leaves fire fields in its wake for 5 seconds, damaging anything caught by the flames. (range: 16 blocks) (damage: 5 - 6 per second)
+- **Fire Breath:** Hold your secondary key to unleash a long range fire breath ability. Upon being aimed at a block, the attack leaves fire fields in its wake for 5 seconds, damaging anything caught by the flames. (range: 16 blocks) (damage: 5 - 6 per second) _Planned: upgradeable power._
 - **Hoarding Instincts:** When standing within 8 blocks of at least 5 [golden blocks](https://github.com/TheArcaneCoven/starlit-origins/wiki/Mod-Contents:-Tags-(blocks)#-golden_blocks), gain +3 armor and armor toughness. Concerned about your treasures, you show increased aggression towards beings known for their liking for gold; you deal 20% more damage at all times to dwarves, piglins and other desert soarers.
 
 ### Negative traits
