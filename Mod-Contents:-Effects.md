@@ -8,4 +8,4 @@ A harmful effect that decreases your eldritch magic resistance by 15% per level,
 # ✧˚·➤ Electrified
 A harmful effect that surrounds you with sparks. Does nothing if you let it run out, however, contact with water will cause contained electricity to release abruptly, removing the effect and dealing 6 points of magic damage in the process (scales with amplifier). Is inflicted when the player gets hit by specific attacks from lightning dragonborns.
 # ✧˚·➤ Slayer's Mark
-A harmful effect inflicted if a dragonslayer void elf successfully hurts you with a spectral arrow. It marks you as a valid target for their ambush ability.
+A harmful effect inflicted if a [dragonslayer void elf](https://github.com/TheArcaneCoven/starlit-origins/wiki/Origin:-Void-Elf#-variant-dragonslayer) successfully hurts you with a spectral arrow. It marks you as a valid target for their ambush ability.
