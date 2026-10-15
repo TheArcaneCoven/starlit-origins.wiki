@@ -21,10 +21,31 @@ _Dragonslayers are void elves who trained to specialise their combat techniques 
 ### Positive traits
 - **Dragon Hunter:** Non-ranged attacks deal 20% more damage to dragon-like creatures; this includes the ender dragon as well as players who have a dragonborn or mineral drake origin.
 - **Efficient Runner:** Sprinting will let you step up full blocks with no need to jump.
+- **Slayer's Mark:** Upon hit, spectral arrows that you shoot may apply the Slayer's Mark effect. (Cooldown: 20s) (Duration:8s)
+- **Slayer's Ambush:** Pressing your primary key while staring at a target affected by Slayer Mark will teleport you behind it, causing a stun and preventing it from moving for the next 2 seconds. The effect is cleared in the process. (Range:16 blocks)
+
+### Negative traits
+- **Creative Aversion:** Evocation magic being the force opposite to ender magic, you take 50% more damage from it.
 
 ## *.☽ Variant: Endermancer
-🟢 Impact: low\
+🟠 Impact: medium\
 _Endermancer void elves have a fearsome reputation, and some may say that a good reason hides behind it; these void elves spent their lives studying and practicing the art of exploiting the energies that's naturally part of them, rendering their ender magic deadlier._
 
 ### Positive traits
 - **Ender Affinity:** Your ender spell power is increased by 20% and your teleport spell is always overlevelled by 1, letting you teleport slightly further than other variants.
+- **Void Veil:** Pressing your primary key covers you with a glowing layer that may block out all projectiles for 10 seconds. (Cooldown: 1min)
+
+### Negative traits
+- **Water Allergy:** You are the only void elf variant who takes true damage from contact with water or rain (2pts per second). Water protection is inefficient.
+
+## *.☽ Variant: End Sentinel
+🟠 Impact: medium\
+_End Sentinels are said to be the descendants of powerful creatures who once called themselves guardians of the Ancient Builders. They may have a preference for peaceful ways, yet their resilience and their natural strength make them dreadful opponents if they decide to step into battle._
+
+### Positive traits
+- **Sentinel's Resilience:** You are the toughest void elf variant, starting your adventure with 8 additional health points and 4 armor points.
+- **Deadly Escape:** Pressing your primary key causes you to let out a screech, at the end of which you strike the ground and teleport according to your cursor's position, gaining brief invisibility and absorption in the process. Entities caught within 4 blocks of the shockwave are launched upwards, left to suffer from fall damage and slowness II for 8 seconds.
+
+### Negative traits
+- **Flexitarian:** You are mostly adapted to eating plants, and cannot eat foods strongly based on meat.
+- **Slow Steps:** Your movement speed is 20% under average, and your attack speed decreased by 10%.
