@@ -25,7 +25,7 @@ _Dragonslayers are void elves who trained to specialise their combat techniques 
 - **Slayer's Ambush:** Pressing your primary key while staring at a target affected by Slayer Mark will teleport you behind it, causing a stun and preventing it from moving for the next 2 seconds. The effect is cleared in the process. (Range:16 blocks)
 
 ### Negative traits
-- **Creative Aversion:** Evocation magic being the force opposite to ender magic, you take 50% more damage from it.
+- **Creative Aversion:** Evocation magic being the force opposite to ender magic, you take 30% more damage from it.
 
 ## *.☽ Variant: Endermancer
 🟠 Impact: medium\
