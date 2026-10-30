@@ -14,7 +14,7 @@ _Once part of other species, Cinderlings got assimilated by the hellish forces o
 
 ### Negative Traits
 - **Conductive:** You are particularly vulnerable to electricity, increasing all lightning-related damage taken by 30%.
-- **Heavy:** You are 10% slower on land and swimming is painfully difficult.
+- **Heavy:** You are 15% slower on land and swimming is painfully difficult.
 - **Vitavore:** Regular food is useless for you. Hunger is restored by consuming the souls of fallen creatures; killing any non-undead entity adds one soul to your soul storage. Press your secondary key to consume a soul and restore your hunger bar (max amount of souls stored: 10).
 
 ## *.☽ Variant: Cinderous Bishop
