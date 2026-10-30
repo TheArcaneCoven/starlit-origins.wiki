@@ -4,7 +4,7 @@ _Once part of other species, Cinderlings got assimilated by the hellish forces o
 
 ### Positive Traits
 - **Of Cinder and Pyrium:** Your origin grants you immunity against fire and lava, as well as a resistance against fire magic, reducing all damage taken from it by 50%.
-- **Dash:** You can leap by pressing your primary key. Landing produces a 2 block radius shockwave dealing 5 damage to entities and decreasing their armor by 10% for 8 seconds (cooldown: 16sec) (note: make upgradeable).
+- **Dash:** You can leap by pressing your primary key. Landing produces a 2 block radius shockwave dealing 5 damage to entities and decreasing their armor by 10% for 8 seconds (cooldown: 16sec). Kill entities to upgrade the power!
 - **Cinderous Fate:** Killing an entity with fire magic has 10% chance to grant you some cinder essence.
 - **Warrior's Endurance:** You have 6 additional health points (3 hearts).
 
